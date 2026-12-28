@@ -7,8 +7,7 @@
 
 ## About Me
 
-<img src="assets/flower.svg" width="230" align="right" alt="" />
-
+<img src="assets/coding.svg" width="320" align="right" alt="" />
 - 👩‍💻 Full Stack & AI Engineer based in South Korea
 - 💼 3+ years of experience at two software companies 
 - 🛠️ Building web apps from start to finish: database, API, website and deploy
