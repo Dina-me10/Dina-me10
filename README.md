@@ -7,13 +7,15 @@
 
 ## About Me
 
-<img src="assets/coding.svg" width="320" align="right" alt="" />
+<img src="coding.svg" width="320" align="right" alt="" />
+
 - 👩‍💻 Full Stack & AI Engineer based in South Korea
-- 💼 3+ years of experience at two software companies 
+- 💼 3+ years of experience at two software companies in Uzbekistan 🇺🇿
 - 🛠️ Building web apps from start to finish: database, API, website and deploy
 - 🤖 Adding AI to real products: chatbots that answer from real data, and image recognition
 - 🚀 All my projects run live on my own server
 - 🇰🇷 한국 거주 풀스택 · AI 엔지니어 | 우즈베키스탄 3년+ 경력 | TypeScript · Python · AI
+
 <br clear="right" />
 
 ## Frontend
