@@ -9,13 +9,12 @@
 
 <img src="assets/flower.svg" width="230" align="right" alt="" />
 
-- 👩‍💻 Full Stack & AI Engineer based in **South Korea** · 3+ years of experience
-- 🧱 Building web products end to end: **NestJS + GraphQL**, Express, **Next.js / React**
-- 🤖 Adding the AI inside them: **RAG**, **QLoRA fine-tuning**, **computer vision** (YOLOv8, OpenCV)
-- 🐳 Everything I build runs on my own server with **Docker, NGINX and HTTPS**
-- 🌱 Currently into multi-agent systems and agentic development
-- 🇰🇷 한국 거주 풀스택 · AI 엔지니어 · 정규직 지원 가능
-
+- 👩‍💻 Full Stack & AI Engineer based in South Korea
+- 💼 3+ years of experience at two software companies 
+- 🛠️ Building web apps from start to finish: database, API, website and deploy
+- 🤖 Adding AI to real products: chatbots that answer from real data, and image recognition
+- 🚀 All my projects run live on my own server
+- 🇰🇷 한국 거주 풀스택 · AI 엔지니어 | 우즈베키스탄 3년+ 경력 | TypeScript · Python · AI
 <br clear="right" />
 
 ## Frontend
