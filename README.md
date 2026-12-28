@@ -59,6 +59,7 @@
 </p>
 <p>
   <img src="https://img.shields.io/badge/Claude_Code-1A0F11?style=for-the-badge&logo=claude&logoColor=D97757" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Cursor-1A0F11?style=for-the-badge&logoColor=white" alt="Cursor" />
-  <img src="https://img.shields.io/badge/MCP-1A0F11?style=for-the-badge" alt="MCP" />
+  <img src="https://img.shields.io/badge/OpenAI_Codex-1A0F11?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex" />
+  <img src="https://img.shields.io/badge/ChatGPT-1A0F11?style=for-the-badge&logo=openai&logoColor=10A37F" alt="ChatGPT" />
+  <img src="https://img.shields.io/badge/Gemini-1A0F11?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" alt="Gemini" />
 </p>
